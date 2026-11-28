@@ -14,4 +14,4 @@ Rick and Morty API: https://rickandmortyapi.com/api/character
   3a. The API sends the total number of characters in data.info.count. I divide it by 20 and round up with Math.ceil to get 42. Then I turn off Prev on page 1 and Next on page 42 with .disabled.
 
 ## Live site
-https://jessparker66.github.io/character-pages/
+https://jessparker66.github.io/Character-pages/
