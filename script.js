@@ -70,4 +70,17 @@ function showCards(characters) {
   });
 }
 
+function nextPage() {
+  page = page + 1;
+  loadPage();
+}
+
+function prevPage() {
+  page = page - 1;
+  loadPage();
+}
+
+nextButton.addEventListener("click", nextPage);
+prevButton.addEventListener("click", prevPage);
+
 loadPage();
